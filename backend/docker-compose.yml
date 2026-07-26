@@ -1,0 +1,17 @@
+version: '3.9'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pharma_app
+    environment:
+      - DATABASE_URL=sqlite:///./pharma_complaints.db
+      - ENVIRONMENT=development
+      - LOG_LEVEL=INFO
+      - SECRET_KEY=dev-key-change-me-in-production-32-chars-minimum
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./storage:/app/storage

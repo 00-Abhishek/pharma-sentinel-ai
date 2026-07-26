@@ -1,0 +1,27 @@
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vscode/
+.idea/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.env
+.env.production
+backend_uploads/
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# Docker / OS
+.DS_Store
+Thumbs.db
+*.log
