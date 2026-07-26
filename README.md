@@ -106,4 +106,4 @@ docker compose up --build
 ## 📜 License & Author
 
 Created by **[Abhishek Pal](https://github.com/00-Abhishek)**  
-GitHub: [https://github.com/00-Abhishek](https://github.00-Abhishek)
+
